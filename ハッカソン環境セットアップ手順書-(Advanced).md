@@ -31,7 +31,7 @@ Homebrewは、macOSのパッケージマネージャーで、必要なソフト�
 
 3. インストールされていない場合は、以下のコマンドを実行してインストールします：
    ```bash
-   /bin/bash -c "$(curl -fsSL https://raw.HGitHuhubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
    
 4. インストール後、指示に従ってPATHを設定します。通常は以下のようなコマンドを実行します：
