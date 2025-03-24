@@ -36,6 +36,8 @@
 
 ### 5. 利用したいデータを投入して Index を作成する
 
+データは PDF, Word, Excel, PPT, txt のデータが利用できます。
+
 - a. 画面中程にある `Add your data` をクリックしてメニューを開きます。`+ Add a new data source` というボタンが現れますので、これをクリックします。
 - b. `Data source` のプルダウンメニューから `Azure Blob Storage` を選びます
 - c. `Blob store` のプルダウンメニューから、`利用者のアカウント名-datasc-store` を選びます。
