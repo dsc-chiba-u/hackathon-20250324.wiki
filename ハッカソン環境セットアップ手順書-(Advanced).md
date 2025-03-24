@@ -11,6 +11,11 @@
 ### 1.2 想定する読者
 このセットアップ手順は、コンピュータの基本的な知識はあるが、特定の開発環境（Python、Azure、WSLなど）に精通していないユーザーを対象としています。
 
+### 1.3 対象リポジトリ
+このセットアップ手順は以下のリポジトリを対象としています：
+- リポジトリURL: https://github.com/dsc-chiba-u/hackathon-20250324/
+- 説明: ハッカソン20250324用の多言語Azure AI Searchアプリケーション
+
 ## 2. macOS環境のセットアップ
 
 ### 2.1 Homebrewのインストール
@@ -26,7 +31,7 @@ Homebrewは、macOSのパッケージマネージャーで、必要なソフト�
 
 3. インストールされていない場合は、以下のコマンドを実行してインストールします：
    ```bash
-   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   /bin/bash -c "$(curl -fsSL https://raw.HGitHuhubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
    
 4. インストール後、指示に従ってPATHを設定します。通常は以下のようなコマンドを実行します：
@@ -174,11 +179,14 @@ Azure CLI公式ドキュメント: https://learn.microsoft.com/ja-jp/cli/azure/i
    cd works
    ```
 
-2. リポジトリをクローンします：
+2. ハッカソンリポジトリをクローンします：
    ```bash
-   git clone https://github.com/username/hackathon-repo.git
-   cd hackathon-repo
+   git clone https://github.com/dsc-chiba-u/hackathon-20250324.git
+   cd hackathon-20250324
    ```
+
+   注意: 
+   - このリポジトリはパブリックリポジトリのため、GitHubアカウントがなくても上記コマンドでクローンできます
 
 ### 4.2 Python仮想環境のセットアップ
 
@@ -203,7 +211,7 @@ Azure CLI公式ドキュメント: https://learn.microsoft.com/ja-jp/cli/azure/i
 
 4. 必要なパッケージをインストールします：
    ```bash
-   pip install -r requirements.txt
+   pip install -r **requirements.txt**
    ```
 
 仮想環境の詳細: https://docs.python.org/ja/3/library/venv.html
@@ -392,12 +400,27 @@ python purge_hackathon_resources.py --list
 python purge_hackathon_resources.py
 ```
 
+### 8.4 GitHubのアクセス問題
+
+プライベートリポジトリへのアクセスに問題がある場合：
+
+1. GitHubアカウントが必要です（パブリックリポジトリの閲覧・クローンのみであればアカウント不要）
+
+2. Gitの設定情報を確認します：
+   ```bash
+   git config --list
+   ```
+
+3. プライベートリポジトリにアクセスするための権限が付与されているか確認します
+   - リポジトリ管理者に連絡し、アクセス権を要求してください
+
 ## 9. 便利なリソースとリンク
 
 - Azure CLI ドキュメント: https://learn.microsoft.com/ja-jp/cli/azure/
 - Python 公式ドキュメント: https://docs.python.org/ja/3/
 - WSL 公式ドキュメント: https://learn.microsoft.com/ja-jp/windows/wsl/
 - Homebrew 公式サイト: https://brew.sh/ja/
+- GitHub ドキュメント: https://docs.github.com/ja
 - Azure OpenAI Service: https://learn.microsoft.com/ja-jp/azure/ai-services/openai/
 - Azure AI Search: https://learn.microsoft.com/ja-jp/azure/search/
 
