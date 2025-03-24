@@ -211,7 +211,7 @@ Azure CLI公式ドキュメント: https://learn.microsoft.com/ja-jp/cli/azure/i
 
 4. 必要なパッケージをインストールします：
    ```bash
-   pip install -r **requirements.txt**
+   pip install -r requirements.txt
    ```
 
 仮想環境の詳細: https://docs.python.org/ja/3/library/venv.html
